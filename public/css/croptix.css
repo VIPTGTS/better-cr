@@ -18,11 +18,11 @@ html.croptix {
 }
 
 /* Header Styles */
-html.croptix .app-layout__header--ywueY {
+html.croptix :is([class^="app-layout__header--"], [class*=" app-layout__header--"]) {
     height: 0px !important;
 }
 
-html.croptix .container--cq5XE.container--has-no-gutters--WqnNJ.header-content {
+html.croptix :is([class^="container--"], [class*=" container--"]):is([class^="container--has-no-gutters--"], [class*=" container--has-no-gutters--"]).header-content {
     border-radius: var(--croptix-radius);
     width: calc(100% - var(--container-inline-padding) - var(--container-inline-padding)) !important;
     margin: 1.25rem var(--container-inline-padding) var(--container-inline-padding) var(--container-inline-padding);
@@ -58,7 +58,7 @@ html.croptix .erc-sticky-header.scrolling-up {
 
 html.croptix .erc-sticky-header.state-sticky,
 html.croptix .search-field-wrapper,
-html.croptix .broadcast-message--sbAcy {
+html.croptix :is([class^="broadcast-message--"], [class*=" broadcast-message--"]) {
     --container-inline-padding: 1.25rem;
 }
 
@@ -77,17 +77,17 @@ html.croptix .erc-authenticated-user-menu-old .erc-header-tile {
 }
 
 /* Buttons & Controls */
-html.croptix .button--xqVd0 {
+html.croptix :is([class^="button--"], [class*=" button--"]) {
     border-radius: var(--croptix-radius);
     box-shadow: var(--croptix-shadow) !important;
 }
 
-html.croptix .button--xqVd0.button--is-type-one-weak--KLvCX,
-html.croptix .button--xqVd0.button--is-type-two-weak--VH7er {
+html.croptix :is([class^="button--"], [class*=" button--"]):is([class^="button--is-type-one-weak--"], [class*=" button--is-type-one-weak--"]),
+html.croptix :is([class^="button--"], [class*=" button--"]):is([class^="button--is-type-two-weak--"], [class*=" button--is-type-two-weak--"]) {
     background-color: var(--croptix-btn-weak);
 }
 
-html.croptix .text--is-regular--M4487 {
+html.croptix :is([class^="text--is-regular--"], [class*=" text--is-regular--"]) {
     font-weight: 500;
 }
 
@@ -96,7 +96,7 @@ html.croptix .video-player-spacer {
     max-height: calc(100vh - 120px) !important;
 }
 
-html.croptix .page-wrapper--has-padding-top--h1N8H {
+html.croptix :is([class^="page-wrapper--has-padding-top--"], [class*=" page-wrapper--has-padding-top--"]) {
     padding-block-start: 6rem;
 }
 
@@ -112,13 +112,13 @@ html.croptix .erc-account .page-wrapper {
     padding-block-start: 7rem;
 }
 
-html.croptix .hero-carousel__content-wrapper--njtFs {
+html.croptix :is([class^="hero-carousel__content-wrapper--"], [class*=" hero-carousel__content-wrapper--"]) {
     margin-top: 80px;
 }
 
 /* Responsive Breakpoints */
 @media (min-width: 35.5em) and (min-height: 43.75rem) {
-    .user-menu--ZzPZG {
+    :is([class^="user-menu--"], [class*=" user-menu--"]) {
         height: auto !important;
     }
 }
@@ -126,11 +126,11 @@ html.croptix .hero-carousel__content-wrapper--njtFs {
 @media (min-width: 35.5em) {
     html.croptix .erc-sticky-header.state-sticky,
     html.croptix .search-field-wrapper,
-    html.croptix .broadcast-message--sbAcy {
+    html.croptix :is([class^="broadcast-message--"], [class*=" broadcast-message--"]) {
         --container-inline-padding: 2.5rem !important;
     }
 
-    html.croptix .page-wrapper--has-padding-top--h1N8H {
+    html.croptix :is([class^="page-wrapper--has-padding-top--"], [class*=" page-wrapper--has-padding-top--"]) {
         padding-block-start: 6rem !important;
     }
 
@@ -142,27 +142,27 @@ html.croptix .hero-carousel__content-wrapper--njtFs {
         padding-block: 8rem 3.75rem !important;
     }
 
-    html.croptix .playable-card--GnRbX {
+    html.croptix :is([class^="playable-card--"], [class*=" playable-card--"]) {
         flex-direction: column;
     }
 }
 
 @media (min-width: 50em) {
-    html.croptix .series-container__grid--IlHFH {
+    html.croptix :is([class^="series-container__grid--"], [class*=" series-container__grid--"]) {
         padding-block-start: 5.5rem !important;
     }
 
-    html.croptix .hero-container__grid--pZ6Z- {
+    html.croptix :is([class^="hero-container__grid--"], [class*=" hero-container__grid--"]) {
         padding-block-start: 5.5rem !important;
     }
 
-    html.croptix .hero-container__sizer--DxOfT {
+    html.croptix :is([class^="hero-container__sizer--"], [class*=" hero-container__sizer--"]) {
         aspect-ratio: 19/7 !important;
         max-height: calc(100vh - var(--under-hero-whitespace));
         min-height: 22.75rem !important;
     }
 
-    html.croptix .page-wrapper--has-padding-top--h1N8H {
+    html.croptix :is([class^="page-wrapper--has-padding-top--"], [class*=" page-wrapper--has-padding-top--"]) {
         padding-block-start: 7.75rem !important;
     }
 }
@@ -180,15 +180,15 @@ html.croptix .hero-carousel__content-wrapper--njtFs {
 @media (min-width: 64em) {
     html.croptix .erc-sticky-header.state-sticky,
     html.croptix .search-field-wrapper,
-    html.croptix .broadcast-message--sbAcy {
+    html.croptix :is([class^="broadcast-message--"], [class*=" broadcast-message--"]) {
         --container-inline-padding: 4rem !important;
     }
 
-    html.croptix .series-container__sizer--42xPb {
+    html.croptix :is([class^="series-container__sizer--"], [class*=" series-container__sizer--"]) {
         max-height: calc(100vh - var(--under-hero-whitespace) + 4rem) !important;
     }
 
-    html.croptix .hero-container__sizer--DxOfT {
+    html.croptix :is([class^="hero-container__sizer--"], [class*=" hero-container__sizer--"]) {
         min-height: 25.5rem !important;
     }
 }
@@ -196,7 +196,7 @@ html.croptix .hero-carousel__content-wrapper--njtFs {
 @media (min-width: 107.5em) {
     html.croptix .erc-sticky-header.state-sticky,
     html.croptix .search-field-wrapper,
-    html.croptix .broadcast-message--sbAcy {
+    html.croptix :is([class^="broadcast-message--"], [class*=" broadcast-message--"]) {
         --container-inline-padding: 5rem !important;
     }
 }
@@ -205,75 +205,75 @@ html.croptix .hero-carousel__content-wrapper--njtFs {
 @media (hover: hover) {
     html.croptix .erc-header-tile:focus,
     html.croptix .erc-header-tile:hover,
-    html.croptix .browse-menu-item__link--JmxT8:focus,
-    html.croptix .browse-menu-item__link--JmxT8:hover,
-    html.croptix .browse-submenu-item__link--SSQp9:focus,
-    html.croptix .browse-submenu-item__link--SSQp9:hover,
-    html.croptix .user-menu-nav-item---CLa2:focus,
-    html.croptix .user-menu-nav-item---CLa2:hover,
+    html.croptix :is([class^="browse-menu-item__link--"], [class*=" browse-menu-item__link--"]):focus,
+    html.croptix :is([class^="browse-menu-item__link--"], [class*=" browse-menu-item__link--"]):hover,
+    html.croptix :is([class^="browse-submenu-item__link--"], [class*=" browse-submenu-item__link--"]):focus,
+    html.croptix :is([class^="browse-submenu-item__link--"], [class*=" browse-submenu-item__link--"]):hover,
+    html.croptix :is([class^="user-menu-nav-item--"], [class*=" user-menu-nav-item--"]):focus,
+    html.croptix :is([class^="user-menu-nav-item--"], [class*=" user-menu-nav-item--"]):hover,
     html.croptix .erc-menu-item-title:focus,
     html.croptix .erc-menu-item-title:hover,
-    html.croptix .user-menu-account-item--is-interactive--XiPoy:focus,
-    html.croptix .user-menu-account-item--is-interactive--XiPoy:hover,
-    html.croptix .dropdown-text-option---72eL:not(.dropdown-text-option--is-disabled--xhPA1):focus,
-    html.croptix .dropdown-text-option---72eL:not(.dropdown-text-option--is-disabled--xhPA1):hover,
-    html.croptix .select-content__option--gq8Uo:focus,
-    html.croptix .select-content__option--gq8Uo:hover,
-    html.croptix .extended-option--Wk-jL:focus,
-    html.croptix .extended-option--Wk-jL:hover {
+    html.croptix :is([class^="user-menu-account-item--is-interactive--"], [class*=" user-menu-account-item--is-interactive--"]):focus,
+    html.croptix :is([class^="user-menu-account-item--is-interactive--"], [class*=" user-menu-account-item--is-interactive--"]):hover,
+    html.croptix :is([class^="dropdown-text-option--"], [class*=" dropdown-text-option--"]):not(:is([class^="dropdown-text-option--is-disabled--"], [class*=" dropdown-text-option--is-disabled--"])):focus,
+    html.croptix :is([class^="dropdown-text-option--"], [class*=" dropdown-text-option--"]):not(:is([class^="dropdown-text-option--is-disabled--"], [class*=" dropdown-text-option--is-disabled--"])):hover,
+    html.croptix :is([class^="select-content__option--"], [class*=" select-content__option--"]):focus,
+    html.croptix :is([class^="select-content__option--"], [class*=" select-content__option--"]):hover,
+    html.croptix :is([class^="extended-option--"], [class*=" extended-option--"]):focus,
+    html.croptix :is([class^="extended-option--"], [class*=" extended-option--"]):hover {
         color: #fff;
         background-color: var(--croptix-hover) !important;
     }
 
-    html.croptix .card:hover .playable-card-more-options--uBSQV,
-    html.croptix .collection-item:hover .playable-card-more-options--uBSQV,
-    html.croptix .playable-card-more-options--uBSQV:has(.dropdown-trigger--is-open--DP-0Q) {
+    html.croptix .card:hover :is([class^="playable-card-more-options--"], [class*=" playable-card-more-options--"]),
+    html.croptix .collection-item:hover :is([class^="playable-card-more-options--"], [class*=" playable-card-more-options--"]),
+    html.croptix :is([class^="playable-card-more-options--"], [class*=" playable-card-more-options--"]):has(:is([class^="dropdown-trigger--is-open--"], [class*=" dropdown-trigger--is-open--"])) {
         right: 13px;
         bottom: 13px;
     }
 }
 
-html.croptix .playable-card-more-options--uBSQV {
+html.croptix :is([class^="playable-card-more-options--"], [class*=" playable-card-more-options--"]) {
     position: absolute;
     right: 0;
     bottom: 0;
 }
 
 /* Dropdown Menus */
-html.croptix .browse-menu--71A2V,
-html.croptix .user-menu--ZzPZG,
+html.croptix :is([class^="browse-menu--"], [class*=" browse-menu--"]),
+html.croptix :is([class^="user-menu--"], [class*=" user-menu--"]),
 html.croptix .erc-news-menu-dropdown,
-html.croptix .dropdown-content--5b5F7 {
+html.croptix :is([class^="dropdown-content--"], [class*=" dropdown-content--"]) {
     background-color: var(--croptix-bg-solid) !important;
     border-radius: var(--croptix-radius);
     box-shadow: var(--croptix-shadow) !important;
     margin-top: 10px;
 }
 
-html.croptix .browse-menu--71A2V,
-html.croptix .user-menu--ZzPZG,
-html.croptix .dropdown-content--5b5F7 {
+html.croptix :is([class^="browse-menu--"], [class*=" browse-menu--"]),
+html.croptix :is([class^="user-menu--"], [class*=" user-menu--"]),
+html.croptix :is([class^="dropdown-content--"], [class*=" dropdown-content--"]) {
     height: auto;
     max-height: calc(100vh - var(--cx-header-height) - 80px);
 }
 
-html.croptix .dropdown-content--5b5F7 {
+html.croptix :is([class^="dropdown-content--"], [class*=" dropdown-content--"]) {
     color: #fff;
 }
 
-html.croptix .dropdown-content__children--HW28H {
+html.croptix :is([class^="dropdown-content__children--"], [class*=" dropdown-content__children--"]) {
     padding-block-start: 0 !important;
     padding-block: 0 !important;
 }
 
-html.croptix .user-menu-section--is-sticky--h7FI8 {
+html.croptix :is([class^="user-menu-section--is-sticky--"], [class*=" user-menu-section--is-sticky--"]) {
     background-color: #272727;
     box-shadow: var(--croptix-shadow) !important;
     border-bottom-left-radius: var(--croptix-radius);
     border-bottom-right-radius: var(--croptix-radius);
 }
 
-html.croptix .user-menu-section--is-sticky--h7FI8::before {
+html.croptix :is([class^="user-menu-section--is-sticky--"], [class*=" user-menu-section--is-sticky--"])::before {
     background-image: none !important;
 }
 
@@ -289,70 +289,70 @@ html.croptix .erc-search-page .search-field-wrapper {
 }
 
 /* Cards & Content */
-html.croptix .content-image--is-sized--SOai1,
-html.croptix .playable-thumbnail--is-sized--ttnK8 {
+html.croptix :is([class^="content-image--is-sized--"], [class*=" content-image--is-sized--"]),
+html.croptix :is([class^="playable-thumbnail--is-sized--"], [class*=" playable-thumbnail--is-sized--"]) {
     border-radius: var(--croptix-radius-lg);
     overflow: hidden;
     height: 100%;
 }
 
-html.croptix .browse-card-hover__content--aD-bn,
-html.croptix .playable-card-hover--preaw {
+html.croptix :is([class^="browse-card-hover__content--"], [class*=" browse-card-hover__content--"]),
+html.croptix :is([class^="playable-card-hover--"], [class*=" playable-card-hover--"]) {
     border-radius: var(--croptix-radius);
     background-color: var(--croptix-bg) !important;
     backdrop-filter: var(--croptix-blur);
     box-shadow: var(--croptix-shadow) !important;
 }
 
-html.croptix .browse-card-hover__content--aD-bn {
+html.croptix :is([class^="browse-card-hover__content--"], [class*=" browse-card-hover__content--"]) {
     padding: 0.5rem;
 }
 
-html.croptix .playable-card-hover--preaw {
+html.croptix :is([class^="playable-card-hover--"], [class*=" playable-card-hover--"]) {
     padding: 0.75rem;
 }
 
-html.croptix .browse-card-hover__poster-wrapper--Yf-IK {
+html.croptix :is([class^="browse-card-hover__poster-wrapper--"], [class*=" browse-card-hover__poster-wrapper--"]) {
     inset: 0 !important;
 }
 
-html.croptix .playable-card-hover__description--4Lpe4 {
+html.croptix :is([class^="playable-card-hover__description--"], [class*=" playable-card-hover__description--"]) {
     --description-max-lines: 4 !important;
 }
 
-html.croptix .playable-card-hover__secondary-title-link--Exdsq {
+html.croptix :is([class^="playable-card-hover__secondary-title-link--"], [class*=" playable-card-hover__secondary-title-link--"]) {
     padding-block-end: 0 !important;
     margin-block-end: 0 !important;
 }
 
-html.croptix .browse-card--esJdT,
+html.croptix :is([class^="browse-card--"], [class*=" browse-card--"]),
 html.croptix .card {
     height: 100%;
 }
 
-html.croptix .browse-card--esJdT {
+html.croptix :is([class^="browse-card--"], [class*=" browse-card--"]) {
     display: flex;
     flex-direction: column;
 }
 
-html.croptix .browse-card__body--yGjzX {
+html.croptix :is([class^="browse-card__body--"], [class*=" browse-card__body--"]) {
     height: 100%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
 }
 
-html.croptix .playable-card--GnRbX {
+html.croptix :is([class^="playable-card--"], [class*=" playable-card--"]) {
     display: flex !important;
     height: 100% !important;
 }
 
-html.croptix .content-image__figure-wrapper--TRCnl {
+html.croptix :is([class^="content-image__figure-wrapper--"], [class*=" content-image__figure-wrapper--"]) {
     height: 100% !important;
 }
 
 /* Player & Thumbnails */
-html.croptix .playable-thumbnail--HKMt2 .playable-thumbnail__duration--p-Ldq {
+html.croptix :is([class^="playable-thumbnail--"], [class*=" playable-thumbnail--"]) :is([class^="playable-thumbnail__duration--"], [class*=" playable-thumbnail__duration--"]) {
     border-radius: var(--croptix-radius);
     background-color: var(--croptix-bg-dark) !important;
     backdrop-filter: var(--croptix-blur);
@@ -362,46 +362,46 @@ html.croptix .playable-thumbnail--HKMt2 .playable-thumbnail__duration--p-Ldq {
     inset-inline-end: 0.5rem !important;
 }
 
-html.croptix .playable-thumbnail-icon__play-overlay--vzI7I {
+html.croptix :is([class^="playable-thumbnail-icon__play-overlay--"], [class*=" playable-thumbnail-icon__play-overlay--"]) {
     align-items: end !important;
     justify-content: start !important;
     padding: 0.5rem;
 }
 
-html.croptix .play-media-icon--is-scalable--ZPGW9 .play-media-icon__symbol--feBy- {
+html.croptix :is([class^="play-media-icon--is-scalable--"], [class*=" play-media-icon--is-scalable--"]) :is([class^="play-media-icon__symbol--"], [class*=" play-media-icon__symbol--"]) {
     margin-inline-start: 0.25rem !important;
 }
 
-html.croptix .play-media-icon--is-scalable--ZPGW9 {
+html.croptix :is([class^="play-media-icon--is-scalable--"], [class*=" play-media-icon--is-scalable--"]) {
     height: 2rem !important;
     width: 2rem !important;
 }
 
-html.croptix .play-media-icon--CpSht,
-html.croptix .progress-bar--4cDQR {
+html.croptix :is([class^="play-media-icon--"], [class*=" play-media-icon--"]),
+html.croptix :is([class^="progress-bar--"], [class*=" progress-bar--"]) {
     background-color: var(--croptix-bg-dark) !important;
     backdrop-filter: var(--croptix-blur);
     box-shadow: var(--croptix-shadow) !important;
 }
 
-html.croptix .play-media-icon--CpSht {
+html.croptix :is([class^="play-media-icon--"], [class*=" play-media-icon--"]) {
     padding: 0.25rem;
     border-radius: var(--croptix-radius) !important;
 }
 
 /* Carousel */
-html.croptix .hero-carousel__page-pill--NDpl-,
-html.croptix .hero-carousel__page-loader--iHKEw {
+html.croptix :is([class^="hero-carousel__page-pill--"], [class*=" hero-carousel__page-pill--"]),
+html.croptix :is([class^="hero-carousel__page-loader--"], [class*=" hero-carousel__page-loader--"]) {
     box-shadow: var(--croptix-shadow) !important;
 }
 
 /* Utilities */
-html.croptix div[data-id]:has(.container--cq5XE.container--is-contained--MuvQK) {
+html.croptix div[data-id]:has(:is([class^="container--"], [class*=" container--"]):is([class^="container--is-contained--"], [class*=" container--is-contained--"])) {
     display: none !important;
 }
 
 /* Email Verify field */
-html.croptix .broadcast-message--sbAcy {
+html.croptix :is([class^="broadcast-message--"], [class*=" broadcast-message--"]) {
     border-radius: var(--croptix-radius);
     background-color: var(--croptix-bg) !important;
     backdrop-filter: var(--croptix-blur);

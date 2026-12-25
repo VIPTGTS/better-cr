@@ -1,4 +1,4 @@
-html.croptix-player .container--cq5XE.container--has-no-gutters--WqnNJ.header-content {
+html.croptix-player :is([class^="container--"], [class*=" container--"]):is([class^="container--has-no-gutters--"], [class*=" container--has-no-gutters--"]).header-content {
     transform: translateY(calc(-100% - 1.25rem)) !important;
     transition: transform 150ms ease;
 }
